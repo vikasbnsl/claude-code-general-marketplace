@@ -1,10 +1,10 @@
 ---
-name: think-critically
-description: Stress-test a claim, plan, diagnosis, prompt, ticket, or linked artifact before acting. Checks the best available evidence source (local repo/data, ticket tracker, GitHub via gh, or docs/internet), separates evidence from assumptions, surfaces alternatives and failure modes, and recommends the next verification step. Use for "think critically", "poke holes in this", "challenge my assumption", or when you want a second-pass analysis before execution.
+name: rethink
+description: Stress-test a claim, plan, diagnosis, prompt, ticket, or linked artifact before acting. Checks the best available evidence source (local repo/data, ticket tracker, GitHub via gh, or docs/internet), separates evidence from assumptions, surfaces alternatives and failure modes, and recommends the next verification step. Use for "rethink", "think critically", "poke holes in this", "challenge my assumption", or when you want a second-pass analysis before execution.
 argument-hint: "<idea / claim / plan / diagnosis / prompt to pressure-test>"
 ---
 
-# /think-critically — Pressure-test before execution
+# /rethink — Pressure-test before execution
 
 Invoke the `critical-thinking-dispatcher` skill with the user's input.
 
@@ -25,4 +25,4 @@ still broad (for example, "my whole approach"), ask the user to pick one focus:
 
 Then proceed with that focus.
 
-Do not jump straight into execution after the analysis. The point of `/think-critically` is to critique first, then recommend whether to execute, research, experiment, narrow the request, or reject the premise.
+Do not jump straight into execution after the analysis. The point of `/rethink` is to critique first, then recommend whether to execute, research, experiment, narrow the request, or reject the premise.

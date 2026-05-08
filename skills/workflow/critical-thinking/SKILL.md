@@ -2,8 +2,8 @@
 name: critical-thinking-dispatcher
 description: |
   Stress-test a user idea, claim, diagnosis, plan, prompt, ticket, or linked
-  artifact before acting. Use when the user says "think critically",
-  "/think-critically", "pressure-test this", "poke holes in this", "challenge
+  artifact before acting. Use when the user says "rethink", "think critically",
+  "/rethink", "pressure-test this", "poke holes in this", "challenge
   my assumption", or "what am I missing?", or wants a second-pass analysis of a
   ticket / issue, GitHub PR/issue/comment, doc/blog claim, or local
   codebase/log-based hypothesis before coding, debugging, writing a story, or
