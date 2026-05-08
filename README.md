@@ -1,4 +1,4 @@
-# cc-regular-marketplace
+# claude-code-general-marketplace
 
 A public Claude Code plugin marketplace with general-purpose commands and skills.
 
@@ -6,7 +6,7 @@ A public Claude Code plugin marketplace with general-purpose commands and skills
 
 | Plugin | Components | Description |
 |---|---|---|
-| `cc-regular` | `/reprompt`, `/think-critically` | General-purpose toolkit — context-aware prompt refiner and pre-execution critique |
+| `claude-code-general` | `/reprompt`, `/think-critically` | General-purpose toolkit — context-aware prompt refiner and pre-execution critique |
 
 ### `/reprompt`
 
@@ -44,8 +44,8 @@ without silently executing.
 In Claude Code:
 
 ```text
-/plugin marketplace add https://github.com/vikasbnsl/cc-regular-marketplace.git
-/plugin install cc-regular@cc-regular-marketplace
+/plugin marketplace add https://github.com/vikasbnsl/claude-code-general-marketplace.git
+/plugin install claude-code-general@claude-code-general-marketplace
 ```
 
 After install, type `/reprompt` in any session.
@@ -55,7 +55,7 @@ After install, type `/reprompt` in any session.
 Third-party marketplaces don't auto-update. To pull the latest version:
 
 ```text
-/plugin marketplace update cc-regular-marketplace
+/plugin marketplace update claude-code-general-marketplace
 ```
 
 If a new component doesn't appear in the slash menu after update, the cache may
