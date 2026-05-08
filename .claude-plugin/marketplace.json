@@ -13,7 +13,7 @@
       "name": "claude-code-general",
       "source": "./",
       "description": "General-purpose Claude Code toolkit — prompt refinement and other utilities",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "category": "productivity",
       "tags": [
         "prompt-engineering",
