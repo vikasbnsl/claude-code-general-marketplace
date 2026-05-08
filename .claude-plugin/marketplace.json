@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-general-marketplace",
+  "owner": {
+    "name": "vikasbnsl",
+    "email": "bansal.vks@gmail.com"
+  },
+  "metadata": {
+    "description": "General-purpose Claude Code commands and skills shared publicly"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-general",
+      "source": "./",
+      "description": "General-purpose Claude Code toolkit — prompt refinement and other utilities",
+      "version": "0.3.0",
+      "category": "productivity",
+      "tags": [
+        "prompt-engineering",
+        "productivity"
+      ]
+    }
+  ]
+}
