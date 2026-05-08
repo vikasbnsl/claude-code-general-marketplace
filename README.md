@@ -6,7 +6,7 @@ A public Claude Code plugin marketplace with general-purpose commands and skills
 
 | Plugin | Components | Description |
 |---|---|---|
-| `cc-regular` | `/reprompt` | General-purpose toolkit — currently a context-aware prompt refiner |
+| `cc-regular` | `/reprompt`, `/think-critically` | General-purpose toolkit — context-aware prompt refiner and pre-execution critique |
 
 ### `/reprompt`
 
@@ -23,6 +23,21 @@ old one but better
 
 Claude rewrites this into a clean, paste-ready prompt, asks for confirmation,
 then executes.
+
+### `/think-critically`
+
+Pressure-tests a claim, plan, diagnosis, design, or prompt before you commit
+to it. Steelman → evidence audit (local repo, ticket tracker, `gh`, or
+official docs) → alternatives → failure modes → calibrated recommendation
+(`execute now` / `research first` / `run a small experiment` /
+`narrow the request` / `reject the premise`).
+
+```text
+/think-critically we should migrate this repo to Bun to fix slow CI
+```
+
+Claude returns a structured critique and ends with one cheap next step,
+without silently executing.
 
 ## Install
 
